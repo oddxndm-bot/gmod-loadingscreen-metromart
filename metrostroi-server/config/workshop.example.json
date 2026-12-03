@@ -1,0 +1,8 @@
+{
+  "workshop_collection_id": "REPLACE_WITH_YOUR_COLLECTION_ID",
+  "notes": [
+    "Create a Steam Workshop collection containing Metrostroi, required dependencies, trains and the selected map.",
+    "Use the collection ID in scripts/start-server.ps1.",
+    "Verify the map's exact BSP name and that the server downloads the collection successfully."
+  ]
+}
